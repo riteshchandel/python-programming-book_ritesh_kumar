@@ -1,0 +1,5 @@
+print(list(range(5)))
+print(list(range(2, 6)))
+print(list(range(2, 11, 2)))
+print(list(range(10, 2, -2)))
+print(list(range(5, 0, -1)))
