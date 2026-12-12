@@ -1,0 +1,5 @@
+>>> 6 * 7
+42
+>>> message = "Hello, Python"
+>>> print(message)
+Hello, Python

@@ -1,0 +1,7 @@
+python --version
+
+# On systems where Python 3 uses a separate command:
+python3 --version
+
+# On Windows, the Python launcher may be used:
+py --version

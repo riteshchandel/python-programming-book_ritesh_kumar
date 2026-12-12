@@ -1,0 +1,7 @@
+>>> 12 + 8
+20
+>>> name = "Python"
+>>> name
+'Python'
+>>> print("Learning", name)
+Learning Python

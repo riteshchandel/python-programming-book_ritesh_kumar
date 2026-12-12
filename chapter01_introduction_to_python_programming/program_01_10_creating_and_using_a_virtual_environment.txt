@@ -1,0 +1,17 @@
+# Create a virtual environment in the folder .venv
+python -m venv .venv
+
+# Activate it on Windows (Command Prompt)
+.venv\Scripts\activate
+
+# Activate it on Linux or macOS
+source .venv/bin/activate
+
+# Install a package inside the active environment
+python -m pip install numpy
+
+# Record the exact package versions used by the project
+python -m pip freeze > requirements.txt
+
+# Rebuild the same environment on another computer
+python -m pip install -r requirements.txt

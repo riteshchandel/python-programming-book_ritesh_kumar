@@ -1,0 +1,5 @@
+python
+# or
+python3
+# On Windows, the Python launcher may also be used:
+py
