@@ -1,0 +1,5 @@
+Total with tip : 2583.0
+Aman     pays Rs. 645.75
+Bhavna   pays Rs. 645.75
+Chirag   pays Rs. 645.75
+Divya    pays Rs. 645.75

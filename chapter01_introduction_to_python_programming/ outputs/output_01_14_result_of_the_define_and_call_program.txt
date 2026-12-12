@@ -1,0 +1,4 @@
+Program begins
+Function has been defined
+Function is running
+Program ends

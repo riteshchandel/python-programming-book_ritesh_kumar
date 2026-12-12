@@ -1,0 +1,2 @@
+Enter an integer: abc
+The input must be a valid integer.

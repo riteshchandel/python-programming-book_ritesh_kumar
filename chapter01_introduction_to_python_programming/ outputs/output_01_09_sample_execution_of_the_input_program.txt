@@ -1,0 +1,4 @@
+Enter your name: Riya
+Enter your age: 20
+Name: Riya
+Age: 20

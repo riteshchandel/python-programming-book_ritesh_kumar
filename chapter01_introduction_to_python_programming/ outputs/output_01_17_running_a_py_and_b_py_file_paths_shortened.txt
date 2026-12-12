@@ -1,0 +1,13 @@
+$ python a.py
+  File "a.py", line 2
+    print("Line 2 runs"
+         ^
+SyntaxError: '(' was never closed
+
+$ python b.py
+Line 1 runs
+Traceback (most recent call last):
+  File "b.py", line 2, in <module>
+    print(total)
+          ^^^^^
+NameError: name 'total' is not defined

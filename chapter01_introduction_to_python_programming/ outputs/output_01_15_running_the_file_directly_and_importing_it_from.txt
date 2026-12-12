@@ -1,0 +1,7 @@
+$ python name_demo.py
+Module name: __main__
+This file is being run directly.
+
+$ python -c "import name_demo"
+Module name: name_demo
+This file has been imported.
