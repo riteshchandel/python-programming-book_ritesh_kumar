@@ -1,0 +1,5 @@
+<class 'bool'> True
+True True
+5
+Rejected: count must be an integer, not a Boolean
+True False True

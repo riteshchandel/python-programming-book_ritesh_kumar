@@ -1,0 +1,3 @@
+('Asha', [78, 85, 91])
+{'student_id': 101, 202: 'number key', (1, 2): 'tuple key'}
+True

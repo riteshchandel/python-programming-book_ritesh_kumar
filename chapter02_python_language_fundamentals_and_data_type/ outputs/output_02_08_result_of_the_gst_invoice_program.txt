@@ -1,0 +1,2 @@
+Items        : Laptop bag, Wireless mouse, USB-C hub
+Invoice total: 21830.0

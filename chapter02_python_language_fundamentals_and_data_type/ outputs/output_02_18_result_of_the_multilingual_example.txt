@@ -1,0 +1,2 @@
+Python supports English, हिन्दी, العربية and 中文.
+48

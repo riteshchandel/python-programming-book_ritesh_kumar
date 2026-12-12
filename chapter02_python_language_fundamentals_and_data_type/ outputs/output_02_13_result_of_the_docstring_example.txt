@@ -1,0 +1,2 @@
+Calculate the discount amount for a given price.
+None

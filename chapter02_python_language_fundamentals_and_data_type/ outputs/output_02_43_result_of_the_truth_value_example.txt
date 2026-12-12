@@ -1,0 +1,9 @@
+0        -> False
+0.0      -> False
+None     -> False
+''       -> False
+[]       -> False
+{}       -> False
+'0'      -> True
+[0]      -> True
+'False'  -> True

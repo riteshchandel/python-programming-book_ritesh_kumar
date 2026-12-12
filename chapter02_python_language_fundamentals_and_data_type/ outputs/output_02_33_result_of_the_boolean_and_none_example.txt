@@ -1,0 +1,3 @@
+True True <class 'bool'>
+2 True
+[2, 4, 9] None <class 'NoneType'>

@@ -1,0 +1,5 @@
+0.30000000000000004
+False
+True
+1.7976931348623157e+308
+15 significant decimal digits

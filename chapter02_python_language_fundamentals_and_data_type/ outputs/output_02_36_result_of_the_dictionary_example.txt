@@ -1,0 +1,7 @@
+Asha
+{'roll_no': 101, 'name': 'Asha', 'marks': 90.0, 'department': 'AI&DS'}
+Not available
+roll_no   : 101
+name      : Asha
+marks     : 90.0
+department: AI&DS

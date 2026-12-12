@@ -1,0 +1,6 @@
+str bytes
+b'\xe0\xa4\xa8\xe0\xa4\xae\xe0\xa4\xb8\xe0\xa5\x8d' ...
+नमस्ते Python True
+Encoding failed: ordinal not in range(128)
+  cannot encode 'é' at position 3
+caf�

@@ -1,0 +1,3 @@
+Enter your age: 19
+<class 'str'>
+Age next year: 20

@@ -1,0 +1,6 @@
+A  U+0041  1 byte(s)  b'A'
+é  U+00E9  2 byte(s)  b'\xc3\xa9'
+अ  U+0905  3 byte(s)  b'\xe0\xa4\x85'
+₹  U+20B9  3 byte(s)  b'\xe2\x82\xb9'
+🙂  U+1F642  4 byte(s)  b'\xf0\x9f\x99\x82'
+3 code points, 8 UTF-8 bytes

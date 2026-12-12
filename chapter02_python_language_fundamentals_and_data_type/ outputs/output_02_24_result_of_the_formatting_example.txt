@@ -1,0 +1,8 @@
+Student: Asha
+Marks: 87.46
+Amount: 125,678.50
+Ratio: 87.5%
+|   Python   |
+|  125,678.50|
+Student: Kabir, Score: 92
+Student: Kabir, Score: 92

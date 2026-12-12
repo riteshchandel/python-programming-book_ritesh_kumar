@@ -1,0 +1,5 @@
+P n yth 6
+['Asha', 22, 86.5, 'AI&DS']
+28.6139 2
+<class 'tuple'> <class 'int'>
+[2, 4, 6, 8, 10]

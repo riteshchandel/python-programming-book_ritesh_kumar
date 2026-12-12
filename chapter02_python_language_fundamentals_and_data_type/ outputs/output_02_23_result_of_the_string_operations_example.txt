@@ -1,0 +1,8 @@
+Data Science
+------------
+True
+[Asha Sharma]
+['Python', 'Data Science', 'Algorithms']
+Python | Data Science | Algorithms
+False
+True

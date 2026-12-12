@@ -1,0 +1,4 @@
+True
+Python is a general-purpose language.
+It supports structured and text-oriented programming.
+She said, "Python is readable."

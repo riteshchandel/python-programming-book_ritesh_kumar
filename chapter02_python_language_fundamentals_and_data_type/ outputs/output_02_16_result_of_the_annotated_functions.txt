@@ -1,0 +1,3 @@
+37.0
+Kabir None
+{'fahrenheit': <class 'float'>, 'return': <class 'float'>}

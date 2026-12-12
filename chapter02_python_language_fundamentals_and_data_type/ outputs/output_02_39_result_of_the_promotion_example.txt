@@ -1,0 +1,5 @@
+10.5 <class 'float'>
+<class 'float'>
+<class 'complex'>
+<class 'complex'>
+2.5

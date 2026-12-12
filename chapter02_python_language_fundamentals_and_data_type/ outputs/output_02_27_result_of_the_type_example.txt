@@ -1,0 +1,5 @@
+<class 'int'> <class 'str'>
+30
+25 units
+True
+True
