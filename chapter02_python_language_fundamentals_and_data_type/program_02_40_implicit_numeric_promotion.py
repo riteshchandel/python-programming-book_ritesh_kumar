@@ -1,0 +1,5 @@
+print(8 + 2.5, type(8 + 2.5))
+print(type(5 + 2.0))
+print(type(5 + 2j))
+print(type(3.0 + 2j))
+print(True + 1.5)

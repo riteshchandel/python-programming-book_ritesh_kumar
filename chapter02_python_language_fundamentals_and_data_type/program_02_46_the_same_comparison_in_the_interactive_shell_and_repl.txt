@@ -1,0 +1,13 @@
+>>> x = 1000                       # interactive shell, Python 3.13
+>>> y = 1000
+>>> x == y
+True
+>>> x is y
+False
+>>> a = 7
+>>> b = 7
+>>> a is b                          # small integers are cached
+True
+
+# identity.py run as a script prints True for x is y,
+# because the compiler stores one constant 1000 for the file

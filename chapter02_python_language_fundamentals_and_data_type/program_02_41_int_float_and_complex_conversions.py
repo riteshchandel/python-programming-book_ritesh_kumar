@@ -1,0 +1,5 @@
+print(int(9.8), int(-9.8), round(9.8))
+print(int("125"), int(True))
+print(int("1010", 2), int("17", 8), int("FF", 16))
+print(float(12), float("45.75"), float("1.2e3"))
+print(complex(5), complex(3, 4), complex("2+5j"))
