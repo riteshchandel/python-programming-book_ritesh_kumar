@@ -1,0 +1,12 @@
+load_settings: raised RuntimeError
+    __cause__   = JSONDecodeError
+    __context__ = JSONDecodeError
+    __suppress_context__ = True
+implicit: raised ZeroDivisionError
+    __cause__   = NoneType
+    __context__ = KeyError
+    __suppress_context__ = False
+hidden: raised TypeError
+    __cause__   = NoneType
+    __context__ = ValueError
+    __suppress_context__ = True

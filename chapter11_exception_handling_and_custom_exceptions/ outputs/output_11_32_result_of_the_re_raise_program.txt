@@ -1,0 +1,2 @@
+  save_marks: logging the failure, then re-raising
+caller handles: negative mark in list

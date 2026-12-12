@@ -1,0 +1,7 @@
+ERROR    fees: unexpected failure for Asha
+Traceback (most recent call last):
+  File "logging_demo.py", line 14, in collect
+    rate = 1000 // (amount - amount)      # a hidden bug
+           ~~~~~^^~~~~~~~~~~~~~~~~~~
+ZeroDivisionError: integer division or modulo by zero
+WARNING  fees: rejected amount 'fifty' for Ravi

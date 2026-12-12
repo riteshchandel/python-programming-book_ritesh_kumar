@@ -1,0 +1,3 @@
+value problem: name is required
+value problem: email is invalid
+type problem:  age must be a whole number

@@ -1,0 +1,8 @@
+Enter amount and number of months: 60000 12
+Monthly instalment: Rs. 5,000.00
+Enter amount and number of months: 60000
+Input error: not enough values to unpack (expected 2, got 1)
+Enter amount and number of months: sixty 12
+Input error: could not convert string to float: 'sixty'
+Enter amount and number of months: 60000 0
+Number of months cannot be zero.

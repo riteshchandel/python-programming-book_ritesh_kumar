@@ -1,0 +1,4 @@
+{'port': 8080}
+ConfigurationError: not valid JSON (cause: Illegal trailing comma
+    before end of object)
+ConfigurationError: 'port' setting is missing

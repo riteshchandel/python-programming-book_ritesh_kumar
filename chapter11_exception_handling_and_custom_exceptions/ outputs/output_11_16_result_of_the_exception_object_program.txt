@@ -1,0 +1,7 @@
+type   : ValueError
+str    : invalid literal for int() with base 10: '12a'
+args   : ("invalid literal for int() with base 10: '12a'",)
+repr   : ValueError("invalid literal for int() with base 10: '12a'")
+line no: 4
+ValueError: invalid literal for int() with base 10: '12a'
+is e still defined? False

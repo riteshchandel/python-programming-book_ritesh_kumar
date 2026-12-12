@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "name_suggestion.py", line 2, in <module>
+    print(totl + 50)
+          ^^^^
+NameError: name 'totl' is not defined. Did you mean: 'total'?

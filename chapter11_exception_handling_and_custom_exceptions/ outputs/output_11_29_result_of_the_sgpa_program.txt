@@ -1,0 +1,3 @@
+SGPA: 9.0
+Unexpected error; details written to the log:
+KeyError: 'A++'

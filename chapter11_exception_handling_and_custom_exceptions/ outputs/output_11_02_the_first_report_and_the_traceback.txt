@@ -1,0 +1,12 @@
+Asha: average 84.7
+Traceback (most recent call last):
+  File "uncaught.py", line 8, in <module>
+    report("Ravi", [])                    # no marks entered yet
+    ~~~~~~^^^^^^^^^^^^
+  File "uncaught.py", line 5, in report
+    print(f"{student}: average {average(marks):.1f}")
+                                ~~~~~~~^^^^^^^
+  File "uncaught.py", line 2, in average
+    return sum(marks) / len(marks)
+           ~~~~~~~~~~~^~~~~~~~~~~~
+ZeroDivisionError: division by zero

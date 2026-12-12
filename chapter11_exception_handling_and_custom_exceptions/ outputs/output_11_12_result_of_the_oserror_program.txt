@@ -1,0 +1,6 @@
+FileNotFoundError
+2 No such file marks.csv
+13 PermissionError
+17 FileExistsError
+110 TimeoutError
+True /no/such/folder/marks.csv

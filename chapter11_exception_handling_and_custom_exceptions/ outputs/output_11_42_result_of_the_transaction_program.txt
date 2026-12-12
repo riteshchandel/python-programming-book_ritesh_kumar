@@ -1,0 +1,5 @@
+{'Asha': 3500, 'Ravi': 2500}
+  rolled back
+ValueError: Ravi would be overdrawn
+{'Asha': 3500, 'Ravi': 2500}
+continued without optional settings

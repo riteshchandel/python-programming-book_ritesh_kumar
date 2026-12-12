@@ -1,0 +1,4 @@
+  cannot convert '3,5': ValueError
+  cannot convert None: TypeError
+  cannot convert [3]: TypeError
+[3.5, None, None, None]

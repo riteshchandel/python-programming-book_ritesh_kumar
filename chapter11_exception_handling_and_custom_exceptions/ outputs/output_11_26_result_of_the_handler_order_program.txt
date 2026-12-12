@@ -1,0 +1,3 @@
+some OS problem
+file not found
+other OS problem: IsADirectoryError

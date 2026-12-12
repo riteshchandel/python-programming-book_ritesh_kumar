@@ -1,0 +1,12 @@
+Attempt 1: enter your roll number: 21A
+  roll numbers contain digits only
+Attempt 2: enter your roll number: 021
+roll = 21
+Attempt 1: enter your roll number: x
+  roll numbers contain digits only
+Attempt 2: enter your roll number: y
+  roll numbers contain digits only
+Attempt 3: enter your roll number: z
+  roll numbers contain digits only
+Too many invalid attempts; please contact the office.
+roll = None

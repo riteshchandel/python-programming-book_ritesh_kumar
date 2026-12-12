@@ -1,0 +1,5 @@
+valid: [78, 85, 91, 64] average 79.5
+  row 3: 'absent'  invalid literal for int() with base 10: 'absent'
+  row 4: ''        invalid literal for int() with base 10: ''
+  row 5: '112'     112 outside 0-100
+  row 7: '8O'      invalid literal for int() with base 10: '8O'

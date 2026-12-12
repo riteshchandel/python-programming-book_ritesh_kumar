@@ -1,0 +1,2 @@
+no student with roll number 21
+KeyError: 'mark' <- the real problem

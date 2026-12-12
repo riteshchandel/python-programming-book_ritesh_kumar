@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "traceback_order.py", line 8, in <module>
+    load(["Asha,88", "Ravi,7x"])
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "traceback_order.py", line 6, in load
+    return [parse(r) for r in records]
+            ~~~~~^^^
+  File "traceback_order.py", line 3, in parse
+    return name, int(marks)
+                 ~~~^^^^^^^
+ValueError: invalid literal for int() with base 10: '7x'

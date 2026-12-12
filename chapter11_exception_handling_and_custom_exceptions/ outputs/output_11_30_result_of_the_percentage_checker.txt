@@ -1,0 +1,7 @@
+82.5   ok: 82.5
+0      ok: 0
+100    ok: 100
+-3     ValueError: percentage must be 0-100, got -3
+140    ValueError: percentage must be 0-100, got 140
+'90'   TypeError: percentage must be a number, not str
+True   TypeError: percentage must be a number, not bool

@@ -1,0 +1,12 @@
+input '4':
+  try: converting
+  else: result 25.0
+  finally: done
+input 'four':
+  try: converting
+  except ValueError
+  finally: done
+input '0':
+  try: converting
+  finally: done
+  (ZeroDivisionError reached the caller)

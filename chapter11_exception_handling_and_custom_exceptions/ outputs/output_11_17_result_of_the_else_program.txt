@@ -1,0 +1,4 @@
+'78,85,91'
+  loaded 3 marks, average 84.7
+'78,8S,91'
+  rejected: invalid literal for int() with base 10: '8S'

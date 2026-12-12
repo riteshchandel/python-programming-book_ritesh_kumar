@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "chain_traceback.py", line 3, in read_port
+    return int(text)
+ValueError: invalid literal for int() with base 10: '80a'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "chain_traceback.py", line 7, in <module>
+    read_port("80a")
+    ~~~~~~~~~^^^^^^^
+  File "chain_traceback.py", line 5, in read_port
+    raise RuntimeError("port setting must be a number") from e
+RuntimeError: port setting must be a number

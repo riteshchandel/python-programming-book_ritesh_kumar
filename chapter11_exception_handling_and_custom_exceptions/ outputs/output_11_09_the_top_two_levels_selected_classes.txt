@@ -1,0 +1,15 @@
+BaseException
+    BaseExceptionGroup
+    Exception
+        ArithmeticError
+        AttributeError
+        ImportError
+        LookupError
+        NameError
+        OSError
+        RuntimeError
+        TypeError
+        ValueError
+    GeneratorExit
+    KeyboardInterrupt
+    SystemExit

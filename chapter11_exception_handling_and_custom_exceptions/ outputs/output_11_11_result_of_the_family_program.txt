@@ -1,0 +1,6 @@
+CSE 118
+ECE -> IndexError list index out of range
+ME -> KeyError 'ME'
+7 / 0         ZeroDivisionError: division by zero
+7 // 0        ZeroDivisionError: integer division or modulo by zero
+2.0 ** 10000  OverflowError: (34, 'Numerical result out of range')

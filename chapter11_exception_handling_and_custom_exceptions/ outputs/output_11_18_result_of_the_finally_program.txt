@@ -1,0 +1,6 @@
+  lock account (amount 1200)
+  unlock account
+3800
+  lock account (amount 9000)
+  unlock account
+  caller sees: insufficient balance

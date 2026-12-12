@@ -1,0 +1,4 @@
+  File "syntax_whole_file.py", line 3
+    for mark in [70, 80, 90]
+                            ^
+SyntaxError: expected ':'

@@ -1,0 +1,4 @@
+B10 issued to M01
+member problem: UnknownMemberError(M09)
+member problem: LoanLimitError(M02 already has 5 books)
+library problem: BookUnavailableError(B11)

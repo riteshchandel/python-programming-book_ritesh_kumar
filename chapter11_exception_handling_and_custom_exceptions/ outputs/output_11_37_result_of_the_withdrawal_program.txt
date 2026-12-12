@@ -1,0 +1,3 @@
+account SB-1021: balance Rs. 12,500, requested Rs. 20,000
+Add Rs. 7,500 or withdraw less.
+balance unchanged: 12500

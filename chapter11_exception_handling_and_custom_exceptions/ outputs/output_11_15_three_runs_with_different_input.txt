@@ -1,0 +1,9 @@
+How many friends share the bill? 3
+Each pays Rs. 800.00
+Program continues normally
+How many friends share the bill? three
+Please enter a whole number.
+Program continues normally
+How many friends share the bill? 0
+At least one person must pay.
+Program continues normally

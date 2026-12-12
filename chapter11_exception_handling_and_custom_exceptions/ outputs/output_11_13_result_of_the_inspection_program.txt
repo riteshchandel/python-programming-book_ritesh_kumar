@@ -1,0 +1,5 @@
+FileNotFoundError  OSError -> Exception -> BaseException -> object
+KeyError           LookupError -> Exception -> BaseException -> object
+ZeroDivisionError  ArithmeticError -> Exception -> BaseException ->
+    object
+True True True

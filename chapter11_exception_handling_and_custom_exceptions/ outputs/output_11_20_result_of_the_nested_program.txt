@@ -1,0 +1,3 @@
+  'notebook:two': bad quantity, using 1
+  'stapler:1': unknown item 'stapler'
+Total: 75

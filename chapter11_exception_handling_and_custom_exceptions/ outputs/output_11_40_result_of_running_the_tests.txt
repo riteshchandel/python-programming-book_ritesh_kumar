@@ -1,0 +1,10 @@
+test_boundaries_accepted
+    (__main__.TestPercentage.test_boundaries_accepted) ... ok
+test_message (__main__.TestPercentage.test_message) ... ok
+test_out_of_range (__main__.TestPercentage.test_out_of_range) ... ok
+test_wrong_types (__main__.TestPercentage.test_wrong_types) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.000s
+
+OK

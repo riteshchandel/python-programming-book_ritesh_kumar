@@ -1,0 +1,3 @@
+Asha registered
+InvalidAgeError: Kabir: age 16 not in 18-120
+caught as ValueError: InvalidAgeError
