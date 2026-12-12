@@ -1,0 +1,4 @@
+10 20 30 exhausted
+list           iterable=True  iterator=False generator=False
+list_iterator  iterable=True  iterator=True  generator=False
+generator      iterable=True  iterator=True  generator=True

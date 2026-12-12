@@ -1,0 +1,7 @@
+generator expression created
+  processing 1
+10
+TypeError at creation: 'int' object is not iterable
+ratios created without error
+20.0
+ZeroDivisionError during iteration: division by zero

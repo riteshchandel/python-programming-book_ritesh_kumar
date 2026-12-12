@@ -1,0 +1,5 @@
+TypeError: can't send non-None value to a just-started generator
+Waiting for input
+You sent: Data processing
+  value after next(): None
+second

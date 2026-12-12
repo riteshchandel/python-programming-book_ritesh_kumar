@@ -1,0 +1,6 @@
+Applying decorator to process_data
+Function definition has completed
+Executing process_data
+Data processed
+Executing process_data
+Data processed

@@ -1,0 +1,6 @@
+  attempt 1 failed (gateway timeout); waiting 0.5 s
+  attempt 2 failed (gateway timeout); waiting 1.0 s
+order A1023: Rs. 2499 PAID
+  attempt 1 failed (service unavailable); waiting 0.5 s
+  attempt 2 failed (service unavailable); waiting 1.0 s
+Gave up: service unavailable

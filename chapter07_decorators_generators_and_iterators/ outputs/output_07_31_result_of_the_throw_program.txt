@@ -1,0 +1,9 @@
+ready (0 processed)
+  processing record-1
+ready (1 processed)
+  recovered from: corrupt record
+ready (1 processed)
+  processing record-2
+ready (2 processed)
+KeyError reached the caller: 'missing field'
+generator has finished

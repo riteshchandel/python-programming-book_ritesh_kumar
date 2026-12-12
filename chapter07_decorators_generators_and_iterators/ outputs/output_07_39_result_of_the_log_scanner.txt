@@ -1,0 +1,4 @@
+09:00:04  payments  gateway timeout
+09:02:45  auth      invalid token
+09:03:02  payments  gateway timeout
+ERROR lines: 3

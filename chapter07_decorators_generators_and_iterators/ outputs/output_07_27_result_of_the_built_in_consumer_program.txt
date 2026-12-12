@@ -1,0 +1,8 @@
+Average   : 70.2
+Highest   : 91
+Any failed: True
+All valid : True
+  checking 65
+  checking 82
+  checking 39
+True

@@ -1,0 +1,2 @@
+['Phone A', 'Phone B', 'Earbuds', 'Speaker', 'Python', 'DSA']
+['ALPHA', 'BETA', 'GAMMA', '(3 lines)']

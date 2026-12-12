@@ -1,0 +1,2 @@
+n=   10,000: first result eager    0.516 ms, lazy 0.0034 ms
+n=1,000,000: first result eager   53.246 ms, lazy 0.0103 ms

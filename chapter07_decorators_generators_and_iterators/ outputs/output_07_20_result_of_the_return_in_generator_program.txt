@@ -1,0 +1,3 @@
+[0, 2, 4, 6]
+StopIteration.value = 2 values produced
+RuntimeError: generator raised StopIteration

@@ -1,0 +1,5 @@
+day 1: cumulative sales Rs. 5200
+day 2: cumulative sales Rs. 8300
+day 3: cumulative sales Rs. 17000
+day 4: cumulative sales Rs. 19400
+day 5: cumulative sales Rs. 26000

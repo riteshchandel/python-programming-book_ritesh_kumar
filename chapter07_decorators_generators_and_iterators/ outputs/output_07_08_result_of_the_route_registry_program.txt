@@ -1,0 +1,4 @@
+['/', '/results']
+GET /         -> Welcome to the student portal
+GET /results  -> Semester results will appear here
+GET /fees     -> 404 Not Found

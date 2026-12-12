@@ -1,0 +1,5 @@
+Before decoration: display_message
+After decoration : wrapper
+Starting the operation
+Processing a request
+The operation has finished

@@ -1,0 +1,5 @@
+generator
+4 16
+[36, 64, 100]
+220
+(9, 'decorator')

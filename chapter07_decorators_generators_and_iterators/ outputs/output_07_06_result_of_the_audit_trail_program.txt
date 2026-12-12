@@ -1,0 +1,4 @@
+Rs. 2500 moved from SB-1021 to SB-3307
+ValueError: amount must be positive
+10:30:00  transfer   2500  -> ok
+10:30:00  transfer    -50  -> failed: amount must be positive

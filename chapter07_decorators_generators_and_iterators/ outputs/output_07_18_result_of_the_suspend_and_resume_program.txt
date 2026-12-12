@@ -1,0 +1,9 @@
+Generator created; nothing has run yet
+  [body] first stage
+next -> 10
+  [body] second stage
+next -> 20
+  [body] final stage
+next -> 30
+  [body] reached the end
+StopIteration: the generator is exhausted

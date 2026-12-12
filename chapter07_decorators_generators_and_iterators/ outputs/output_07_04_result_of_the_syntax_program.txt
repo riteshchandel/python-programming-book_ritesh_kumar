@@ -1,0 +1,5 @@
+Starting status_a
+System ready
+Starting status_b
+System ready
+wrapper

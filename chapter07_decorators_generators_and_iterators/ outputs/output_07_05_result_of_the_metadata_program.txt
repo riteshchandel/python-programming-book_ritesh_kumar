@@ -1,0 +1,4 @@
+wrapper | None
+area_b | Return the area of a rectangle.
+20 20
+area_b False

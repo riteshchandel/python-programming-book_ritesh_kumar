@@ -1,0 +1,9 @@
+  log: calling reciprocal_a(4,)
+reciprocal_a with 4 : 0.25
+reciprocal_a with -2:
+  log: calling reciprocal_a(-2,)
+  ValueError: -2 is not positive
+  log: calling reciprocal_b(4,)
+reciprocal_b with 4 : 0.25
+reciprocal_b with -2:
+  ValueError: -2 is not positive

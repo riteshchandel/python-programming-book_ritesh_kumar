@@ -1,0 +1,6 @@
+[LOG] calculate_total started
+[LOG] calculate_total finished
+60
+[LOG] calculate_average started
+[LOG] calculate_average finished
+20.0

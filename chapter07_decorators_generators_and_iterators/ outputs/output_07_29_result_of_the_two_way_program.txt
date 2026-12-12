@@ -1,0 +1,4 @@
+  generator started
+Ready
+  received: Hello
+Processed 'Hello'

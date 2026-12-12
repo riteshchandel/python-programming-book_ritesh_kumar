@@ -1,0 +1,7 @@
+-> add(10, 20) {}
+<- add returned 30
+-> welcome('Anita',) {}
+<- welcome returned 'Welcome, Anita!'
+-> welcome() {'name': 'Rahul', 'message': 'Good morning'}
+<- welcome returned 'Good morning, Rahul!'
+forgetful decorator: None
