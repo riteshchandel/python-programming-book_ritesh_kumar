@@ -1,0 +1,6 @@
+ok
+Grocer     2400  ok
+Metro       -40  rejected: amount must be positive
+Landlord   8000  rejected: daily limit exceeded
+Cab         300  ok
+Balance: 12300

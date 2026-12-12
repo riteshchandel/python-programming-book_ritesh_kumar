@@ -1,0 +1,5 @@
+Foundations of Computing (320 pages)
+Book('Foundations of Computing', 320)
+320
+[Book('Foundations of Computing', 320), Book('Data Structures', 410)]
+Selected: Foundations of Computing (320 pages)

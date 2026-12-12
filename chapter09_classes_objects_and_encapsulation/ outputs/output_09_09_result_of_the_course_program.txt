@@ -1,0 +1,8 @@
+'Asha'   -> True
+'Ravi'   -> True
+' '      -> False
+'Asha'   -> False
+'Meera'  -> True
+'Kabir'  -> False
+ICT-104: Python Programming (3/3 enrolled)
+AID-205: Introduction to AI (1/2 enrolled) | seats left: 1

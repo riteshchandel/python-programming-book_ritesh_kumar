@@ -1,0 +1,5 @@
+Riya 0
+False True
+AttributeError: 'Account' object has no attribute '__pin'
+['holder', '_attempts', '_Account__pin']
+4321

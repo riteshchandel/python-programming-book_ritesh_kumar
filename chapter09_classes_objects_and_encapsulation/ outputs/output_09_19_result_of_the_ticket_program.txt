@@ -1,0 +1,3 @@
+Ticket(Ravi, 12951, SL, berth=None, concession=False)
+Ticket(Asha, 12002, 3A, berth=LB, concession=False)
+Ticket(Meera, 22436, SL, berth=None, concession=True)

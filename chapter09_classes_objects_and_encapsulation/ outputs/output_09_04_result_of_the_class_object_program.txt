@@ -1,0 +1,5 @@
+The class body is running
+<class '__main__.Student'>
+<class 'type'>
+Student ADGIPS
+function

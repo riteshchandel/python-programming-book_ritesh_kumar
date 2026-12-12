@@ -1,0 +1,4 @@
+45000 {'name': 'Meera', '_salary': 45000}
+ValueError: salary cannot be negative
+TypeError: salary must be a number
+ValueError: salary cannot be negative

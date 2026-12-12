@@ -1,0 +1,6 @@
+Student('Ravi', 22, 74.5)
+Student('Asha', 21, 88.0)
+Student('Meera', 23, 91)
+2026-08-01
+{'math': 0, 'physics': 0}
+256

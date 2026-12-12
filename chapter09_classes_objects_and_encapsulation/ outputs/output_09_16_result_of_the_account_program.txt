@@ -1,0 +1,4 @@
+True False True
+credit     1500      6500
+debit      2000      4500
+Balance: 4500

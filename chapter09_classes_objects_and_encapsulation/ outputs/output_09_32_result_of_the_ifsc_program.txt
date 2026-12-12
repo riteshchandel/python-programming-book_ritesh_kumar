@@ -1,0 +1,5 @@
+SBIN0001234  True
+HDFC0ABC123  True
+SBIN1001234  False
+sbi0001      False
+True

@@ -1,0 +1,3 @@
+AC204 1000
+('AC-205', 500) rejected: Account number must be alphanumeric
+('AC206', -50) rejected: Opening balance cannot be negative

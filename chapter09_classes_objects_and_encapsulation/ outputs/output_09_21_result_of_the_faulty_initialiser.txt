@@ -1,0 +1,1 @@
+TypeError: __init__() should return None, not 'Point'

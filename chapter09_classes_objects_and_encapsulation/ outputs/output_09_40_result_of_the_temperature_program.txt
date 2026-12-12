@@ -1,0 +1,3 @@
+36.6 97.88
+100.0 212.0
+ValueError: below absolute zero
