@@ -1,0 +1,7 @@
+7 + 3 * 4                  -> 19
+(7 + 3) * 4                -> 40
+40 / 5 / 2                 -> 4.0
+2 ** 2 ** 3                -> 256
+not 4 > 2                  -> False
+True or False and False    -> True
+5 < 8 < 12                 -> True

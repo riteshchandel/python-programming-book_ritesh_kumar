@@ -1,0 +1,4 @@
+Evaluating left
+Evaluating right
+Evaluating third
+Answer: 18

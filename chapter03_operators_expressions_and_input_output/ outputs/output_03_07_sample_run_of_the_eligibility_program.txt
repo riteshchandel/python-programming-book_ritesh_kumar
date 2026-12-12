@@ -1,0 +1,7 @@
+Enter student name: Ritika
+Enter marks in subject 1: 72
+Enter marks in subject 2: 58.5
+Enter marks in subject 3: 81
+Student: Ritika
+Average: 70.5
+Eligible: True

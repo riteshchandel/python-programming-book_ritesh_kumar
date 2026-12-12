@@ -1,0 +1,20 @@
+$ python argparse_avg.py 72 85
+Average = 78.50
+$ python argparse_avg.py 72 85 -d 3
+Average = 78.500
+$ python argparse_avg.py 72
+usage: argparse_avg.py [-h] [-d DECIMALS] first second
+argparse_avg.py: error: the following arguments are required: second
+$ python argparse_avg.py -h
+usage: argparse_avg.py [-h] [-d DECIMALS] first second
+
+Calculate the average of two numbers
+
+positional arguments:
+  first                 first numeric value
+  second                second numeric value
+
+options:
+  -h, --help            show this help message and exit
+  -d, --decimals DECIMALS
+                        digits after the decimal point (default: 2)

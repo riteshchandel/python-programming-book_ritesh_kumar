@@ -1,0 +1,3 @@
+list:   420.04 ms for 1000 searches
+set :     0.03 ms for 1000 searches
+set is about 14,988 times faster here

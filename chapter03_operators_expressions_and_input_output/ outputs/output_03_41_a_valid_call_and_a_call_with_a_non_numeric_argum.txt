@@ -1,0 +1,6 @@
+$ python add_numbers.py 12.5 7
+Sum = 19.5
+$ python add_numbers.py 12 seven
+Error: both arguments must be valid numbers.
+$ echo "Exit status: $?"
+Exit status: 2

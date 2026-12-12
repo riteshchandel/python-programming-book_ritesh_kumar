@@ -1,0 +1,9 @@
+$ python streams.py
+Normal output
+Output through the stream
+Diagnostic message
+$ python streams.py 2> errors.txt
+Normal output
+Output through the stream
+$ cat errors.txt
+Diagnostic message

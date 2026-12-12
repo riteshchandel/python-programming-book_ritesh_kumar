@@ -1,0 +1,6 @@
+Enter a quantity from 1 to 100: ten
+Enter a whole number.
+Enter a quantity from 1 to 100: 150
+Quantity must be between 1 and 100.
+Enter a quantity from 1 to 100: 25
+Accepted quantity: 25

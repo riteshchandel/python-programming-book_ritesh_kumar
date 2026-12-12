@@ -1,0 +1,5 @@
+False
+True
+Right operand evaluated
+True
+List is empty or has another first item

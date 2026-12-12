@@ -1,0 +1,5 @@
+Student Aarav scored 91 marks.
+Aarav obtained 91 marks. Aarav is eligible.
+Name: Aarav, Average: 86.44
+1,234,567.89
+[    1234567.89]

@@ -1,0 +1,4 @@
+$ printf 'python\n\njava\nsql\n' | python upper_lines.py
+PYTHON
+JAVA
+SQL

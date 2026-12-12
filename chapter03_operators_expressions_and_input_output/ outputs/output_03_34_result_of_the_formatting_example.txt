@@ -1,0 +1,4 @@
+Student Aarav scored 91 marks.
+'A\nB'  1.250000e+03  ff  10
+Temperature:    27.46 C
+Value: 000042

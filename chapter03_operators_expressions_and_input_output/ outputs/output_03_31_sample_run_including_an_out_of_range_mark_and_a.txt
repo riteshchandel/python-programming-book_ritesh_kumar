@@ -1,0 +1,14 @@
+Enter student name:   Aditi Rao
+Enter marks for subject 1 (0-100): 88
+Enter marks for subject 2 (0-100): 105
+Marks must be between 0 and 100.
+Enter marks for subject 2 (0-100): 79.5
+Enter marks for subject 3 (0-100): seventy
+Enter a valid number.
+Enter marks for subject 3 (0-100): 91
+
+STUDENT RESULT
+------------------------------
+Name   : Aditi Rao
+Total  : 258.50
+Average: 86.17

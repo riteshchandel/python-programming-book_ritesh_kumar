@@ -1,0 +1,9 @@
+$ cat marks.txt
+78
+85
+91
+66
+
+74
+$ python total_marks.py < marks.txt
+5 values, total = 394.0, average = 78.80

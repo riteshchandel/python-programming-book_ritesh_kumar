@@ -1,0 +1,6 @@
+Enter three integers: 12 18 30
+Sum: 60  Average: 20.0
+Enter three integers: 12 18
+Exactly three values are required.
+Enter three integers: 12 x 30
+All values must be integers.

@@ -1,0 +1,7 @@
+Student: Aarav, Average: 86.4375
+Student: Aarav, Average: 86.44
+Area = 60
+Price: Rs. 1,250.50   Completion: 82.3%
+'Python\nProgramming'
+count=7  count * 2 = 14
+|Python      |      Python|   Python   |

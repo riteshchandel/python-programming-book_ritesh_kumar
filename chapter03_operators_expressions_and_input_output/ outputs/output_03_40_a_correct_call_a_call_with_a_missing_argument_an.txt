@@ -1,0 +1,7 @@
+$ python student_info.py Ananya 5
+Student : Ananya
+Semester: 5
+$ python student_info.py Ananya
+Usage: python student_info.py <name> <semester>
+$ echo "Exit status: $?"
+Exit status: 1

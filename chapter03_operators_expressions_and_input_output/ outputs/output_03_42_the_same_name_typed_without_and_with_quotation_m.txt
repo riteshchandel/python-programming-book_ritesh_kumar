@@ -1,0 +1,6 @@
+$ python welcome.py Ananya Sharma
+Arguments received: ['Ananya', 'Sharma']
+Welcome, Ananya Sharma!
+$ python welcome.py "Ananya Sharma"
+Arguments received: ['Ananya Sharma']
+Welcome, Ananya Sharma!

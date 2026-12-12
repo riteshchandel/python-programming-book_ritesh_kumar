@@ -1,0 +1,5 @@
+101
+read: True write: False execute: True
+owner  7  rwx
+group  5  r-x
+others 4  r--

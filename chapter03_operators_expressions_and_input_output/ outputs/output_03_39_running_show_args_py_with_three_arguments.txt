@@ -1,0 +1,7 @@
+$ python show_args.py red 25 Delhi
+['show_args.py', 'red', '25', 'Delhi']
+Number of elements: 4
+0 'show_args.py' str
+1 'red' str
+2 '25' str
+3 'Delhi' str

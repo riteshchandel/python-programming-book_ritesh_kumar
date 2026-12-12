@@ -1,0 +1,4 @@
+$ python count_lines.py notice.txt
+Lines: 3  Words: 13  Characters: 82
+$ python count_lines.py notes.txt
+Error: file not found: notes.txt

@@ -1,0 +1,6 @@
+Enter your name: Kabir
+Enter your age: 19
+Welcome, Kabir
+Next year, you will be 20
+Enter marks: eighty
+Please enter a valid numeric value.
