@@ -1,0 +1,5 @@
+12 12
+False False
+5 5
+3.5 3.5 NotImplemented
+3.5

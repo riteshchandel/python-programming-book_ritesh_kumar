@@ -1,0 +1,5 @@
+Lenovo device is on
+Lenovo laptop, 16 GB RAM
+electronics
+{'brand': 'Lenovo', 'ram_gb': 16}
+False True

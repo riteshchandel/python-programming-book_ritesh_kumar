@@ -1,0 +1,4 @@
+SavingsAccount Asha    10,500.00
+FixedDeposit   Ravi    23,143.93
+CurrentAccount Meera        0.00
+['SavingsAccount', 'FixedDeposit', 'CurrentAccount']

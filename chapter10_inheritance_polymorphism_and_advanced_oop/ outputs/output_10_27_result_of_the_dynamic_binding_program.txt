@@ -1,0 +1,3 @@
+['raw value', 'calibrated value']
+['value in °C', 'calibrated value']
+['one-off value', 'calibrated value'] function

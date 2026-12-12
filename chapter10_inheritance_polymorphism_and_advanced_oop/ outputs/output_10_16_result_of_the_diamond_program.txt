@@ -1,0 +1,5 @@
+Final.setup
+Left.setup
+Right.setup
+Root.setup
+['Final', 'Left', 'Right', 'Root', 'object']

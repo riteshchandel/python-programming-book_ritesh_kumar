@@ -1,0 +1,4 @@
+Vector(13, 4) Vector(7, -4) Vector(-3, -4)
+Vector(6, 8) Vector(6, 8) 5.0
+True
+TypeError: unsupported operand type(s) for +: 'Vector' and 'int'

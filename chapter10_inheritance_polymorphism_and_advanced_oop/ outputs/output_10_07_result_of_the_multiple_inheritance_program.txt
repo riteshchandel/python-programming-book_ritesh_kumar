@@ -1,0 +1,4 @@
+scanned 'Aadhaar card' at 600 dpi; printed 2 pages
+printed 10 pages | total 12
+(<class '__main__.Printer'>, <class '__main__.Scanner'>)
+True True

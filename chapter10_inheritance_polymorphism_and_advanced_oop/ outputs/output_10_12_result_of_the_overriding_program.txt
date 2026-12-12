@@ -1,0 +1,3 @@
+EMAIL to asha@example.com: Your order OD101 has been shipped today.
+SMS to +91-98xxxxxx10: Your order OD101 has
+(generic) to user#204: Your order OD101 has been shipped today.

@@ -1,0 +1,2 @@
+Swift: petrol engine (66 kW) started
+Nexon EV: motor ready, battery 40.5 kWh

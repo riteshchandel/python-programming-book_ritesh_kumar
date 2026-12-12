@@ -1,0 +1,4 @@
+TypeError: Can't instantiate abstract class Shape without an
+    implementation for abstract methods 'area', 'perimeter'
+153.94 43.98
+['area', 'perimeter']

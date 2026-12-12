@@ -1,0 +1,4 @@
+7 Admission form 2026-11-14 10:00:00 ['2026', 'B.Tech']
+['Record', 'Named', 'Timestamped', 'Tagged', 'object']
+TypeError: object.__init__() takes exactly one argument (the instance
+    to initialize)

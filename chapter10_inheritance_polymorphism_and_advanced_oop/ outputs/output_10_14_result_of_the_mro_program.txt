@@ -1,0 +1,3 @@
+D: D -> A -> B -> O -> object
+E: E -> B -> C -> O -> object
+F: F -> D -> A -> E -> B -> C -> O -> object

@@ -1,0 +1,2 @@
+{'name': 'Kabir', 'emp_id': 'TA-07', 'roll_no': 31}
+['TeachingAssistant', 'Student', 'Employee', 'Person', 'object']

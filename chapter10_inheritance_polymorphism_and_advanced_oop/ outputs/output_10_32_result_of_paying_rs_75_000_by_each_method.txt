@@ -1,0 +1,3 @@
+UPI         paid Rs. 75,000.00 by UPI
+Card        rejected: not authorised
+NetBanking  paid Rs. 75,010.00 by NetBanking

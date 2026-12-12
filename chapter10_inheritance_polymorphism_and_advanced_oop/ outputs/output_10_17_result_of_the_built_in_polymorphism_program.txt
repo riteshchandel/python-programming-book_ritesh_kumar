@@ -1,0 +1,5 @@
+str    len = 5
+list   len = 3
+dict   len = 1
+range  len = 10
+5 23 [2, 3] (2, 3)

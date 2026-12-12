@@ -1,0 +1,2 @@
+12 subclasses, e.g. ['PlainEmailNotifier', 'PlainSMSNotifier']
+7 component classes

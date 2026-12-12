@@ -1,0 +1,9 @@
+CSVExporter
+Asha,88
+Ravi,74
+JSONExporter
+[["Asha", 88], ["Ravi", 74]]
+MarkdownExporter
+| Asha | 88 |
+| Ravi | 74 |
+[(<class 'object'>,), (<class 'object'>,)]

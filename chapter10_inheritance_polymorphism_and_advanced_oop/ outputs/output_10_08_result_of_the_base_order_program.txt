@@ -1,0 +1,3 @@
+phone
+camera
+['SmartphoneA', 'Phone', 'Camera', 'object']

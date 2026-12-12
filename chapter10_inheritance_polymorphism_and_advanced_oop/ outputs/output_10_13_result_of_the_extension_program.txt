@@ -1,0 +1,2 @@
+Arun, salary Rs. 60,000
+Nisha, salary Rs. 250,000, manages 3, reports to the board
