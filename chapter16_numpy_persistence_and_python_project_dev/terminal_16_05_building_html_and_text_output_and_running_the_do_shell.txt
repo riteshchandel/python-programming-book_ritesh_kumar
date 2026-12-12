@@ -1,0 +1,53 @@
+$ .venv/bin/python -m sphinx -q -b html docs docs/_build/html
+$ ls docs/_build/html
+_modules
+_sources
+_static
+api.html
+genindex.html
+index.html
+objects.inv
+py-modindex.html
+search.html
+searchindex.js
+usage.html
+$ .venv/bin/python -m sphinx -q -b text docs docs/_build/text
+$ head -n 33 docs/_build/text/api.txt
+API reference
+*************
+
+Analysis of hourly PM2.5 readings.
+
+Readings are held in a two-dimensional array with one row per station
+and one column per hour; missing hours are stored as NaN.
+
+aqikit.analysis.category(pm25)
+
+   Return the air-quality category of a 24-hour PM2.5 average.
+
+   Parameters:
+      **pm25** (*float*) -- Mean concentration in micrograms per cubic
+      metre.
+
+   Returns:
+      One of "Good", "Satisfactory", "Moderate", "Poor", "Very Poor"
+      or "Severe".
+
+   Return type:
+      str
+
+   Raises:
+      **ValueError** -- If *pm25* is negative or not finite.
+
+   -[ Examples ]-
+
+   >>> category(42.0)
+   'Satisfactory'
+   >>> category(251)
+   'Severe'
+$ .venv/bin/python -m sphinx -q -b doctest docs docs/_build/doctest
+$ tail -n 4 docs/_build/doctest/output.txt
+    4 tests
+    0 failures in tests
+    0 failures in setup code
+    0 failures in cleanup code

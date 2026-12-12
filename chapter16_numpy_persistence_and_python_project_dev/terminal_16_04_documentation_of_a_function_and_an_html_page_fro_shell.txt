@@ -1,0 +1,30 @@
+$ .venv/bin/python -m pydoc aqikit.analysis.category
+Help on function category in aqikit.analysis:
+
+aqikit.analysis.category = category(pm25: 'float') -> 'str'
+    Return the air-quality category of a 24-hour PM2.5 average.
+
+    Parameters
+    ----------
+    pm25 : float
+        Mean concentration in micrograms per cubic metre.
+
+    Returns
+    -------
+    str
+        One of ``Good``, ``Satisfactory``, ``Moderate``, ``Poor``,
+        ``Very Poor`` or ``Severe``.
+
+    Raises
+    ------
+    ValueError
+        If `pm25` is negative or not finite.
+
+    Examples
+    --------
+    >>> category(42.0)
+    'Satisfactory'
+    >>> category(251)
+    'Severe'
+$ .venv/bin/python -m pydoc -w aqikit.analysis
+wrote aqikit.analysis.html

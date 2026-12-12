@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aqikit"
+version = "0.1.0"
+description = "Summaries of hourly PM2.5 readings from stations"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+authors = [{ name = "A. Student", email = "student@example.edu" }]
+dependencies = ["numpy>=1.26"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Atmospheric Science",
+]
+
+[project.optional-dependencies]
+dev = ["mypy", "ruff", "sphinx", "build", "twine"]
+
+[project.scripts]
+aqi-report = "aqikit.cli:main"
+
+[tool.ruff]
+line-length = 79
+
+[tool.mypy]
+strict = true
