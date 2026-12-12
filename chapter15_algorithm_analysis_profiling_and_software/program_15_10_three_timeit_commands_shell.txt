@@ -1,0 +1,3 @@
+python -m timeit "sum(range(100))"
+python -m timeit -s "data = list(range(10_000))" "9_999 in data"
+python -m timeit -s "data = set(range(10_000))" "9_999 in data"
