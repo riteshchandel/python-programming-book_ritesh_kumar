@@ -1,0 +1,8 @@
+Course popularity:
+  Python 3
+  DBMS   2
+  AI     2
+Students in each course:
+  AI     Kabir, Asha
+  DBMS   Ravi, Neha
+  Python Asha, Meera, Ravi

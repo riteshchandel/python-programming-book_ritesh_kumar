@@ -1,0 +1,12 @@
+$ python main.py
+Traceback (most recent call last):
+  File "/home/student/circular_demo/main.py", line 1, in <module>
+    import orders
+  File "/home/student/circular_demo/orders.py", line 1, in <module>
+    from billing import make_invoice
+  File "/home/student/circular_demo/billing.py", line 1, in <module>
+    from orders import order_total      # orders is not finished yet
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ImportError: cannot import name 'order_total' from 'orders' (consider
+    renaming '/home/student/circular_demo/orders.py' if it has the same
+    name as a library you intended to import)

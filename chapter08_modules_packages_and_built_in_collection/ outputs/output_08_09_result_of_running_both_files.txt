@@ -1,0 +1,8 @@
+$ python grade_report.py 82
+Marks 82 -> grade A
+$ python transcript.py
+95 O
+81 A
+66 B
+47 C
+22 F

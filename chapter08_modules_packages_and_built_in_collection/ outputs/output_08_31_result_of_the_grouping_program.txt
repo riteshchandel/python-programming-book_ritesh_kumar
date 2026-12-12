@@ -1,0 +1,4 @@
+AI&DS  ['Asha', 'Meera', 'Neha']
+CSE    ['Ravi', 'Kabir']
+ECE    ['Isha']
+{'Asha': ['Python', 'SQL'], 'Ravi': ['Java']}

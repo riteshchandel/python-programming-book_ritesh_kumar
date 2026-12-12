@@ -1,0 +1,5 @@
+101 Asha ['DBMS', 'Python']
+102 Ravi ['Python', 'Statistics']
+103 Meera ['DBMS', 'Statistics']
+Selected: ['DBMS', 'Python', 'Statistics']
+All valid: True

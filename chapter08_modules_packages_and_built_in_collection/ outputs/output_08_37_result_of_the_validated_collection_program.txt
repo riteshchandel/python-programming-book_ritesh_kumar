@@ -1,0 +1,4 @@
+PositiveValues([2.5, 4, 7.2, 3]) 4 16.7 7.2
+ValueError: -1 is not positive
+TypeError: a number is required, not True
+TypeError: a number is required, not '5'

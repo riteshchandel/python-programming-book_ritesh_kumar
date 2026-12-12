@@ -1,0 +1,3 @@
+('Asha', 'Ravi', 'Neha', 'Kabir', 'Isha') 5
+['Isha', 'Neha', 'Ravi']
+['Asha', 'Neha', 'Ravi', 'Kabir', 'Isha']

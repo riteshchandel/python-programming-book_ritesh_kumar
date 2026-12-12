@@ -1,0 +1,6 @@
+deque(['task-1', 'task-2', 'task-3', 'task-4'])
+task-1 task-4 deque(['task-2', 'task-3'])
+deque([2, 1, 3, 4, 5, 6])
+deque(['D', 'A', 'B', 'C'])
+deque(['B', 'C', 'D', 'A'])
+TypeError: sequence index must be integer, not 'slice'

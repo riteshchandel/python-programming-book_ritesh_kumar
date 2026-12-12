@@ -1,0 +1,6 @@
+rice_g    needed  3200 stock  3500
+peas_g    needed   800 stock   700
+carrot_g  needed   600 stock   600
+oil_ml    needed   400 stock   350
+shortage: {'peas_g': 100, 'oil_ml': 50}
+plates possible with current stock: 35

@@ -1,0 +1,7 @@
+$ python -m venv --without-pip .venv
+$ python check.py
+prefix   : /usr/local
+in venv? : False
+$ .venv/bin/python check.py
+prefix   : /home/student/venv_demo/.venv
+in venv? : True

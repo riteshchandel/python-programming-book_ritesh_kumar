@@ -1,0 +1,5 @@
+sum       : Counter({'tea': 7, 'coffee': 7, 'water': 3, 'juice': 2})
+difference: Counter({'tea': 3, 'juice': 2})
+min (&)   : Counter({'coffee': 3, 'tea': 2})
+max (|)   : Counter({'tea': 5, 'coffee': 4, 'water': 3, 'juice': 2})
+Counter({'A': 4}) Counter({'C': 2})

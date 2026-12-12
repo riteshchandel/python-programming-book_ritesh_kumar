@@ -1,0 +1,6 @@
+['test', 'package', 'compile']
+['package', 'test', 'compile']
+('package', 'todo') ('compile', 'todo')
+['c', 'b', 'a']
+False True
+True

@@ -1,0 +1,6 @@
+executable : /usr/local/bin/python3
+prefix     : /usr/local
+in a venv? : False
+site-packages:
+    /usr/local/lib/python3.13/site-packages
+path separator for PYTHONPATH: ':'

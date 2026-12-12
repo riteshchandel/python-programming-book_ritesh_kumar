@@ -1,0 +1,6 @@
+$ python main.py
+>> noisy.py is being executed
+value: 100
+in sys.modules: True
+>> noisy.py is being executed
+after reload: 100

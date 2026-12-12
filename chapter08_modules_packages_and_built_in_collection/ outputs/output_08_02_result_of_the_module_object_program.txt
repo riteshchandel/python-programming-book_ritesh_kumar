@@ -1,0 +1,6 @@
+module
+math
+This module provides access to the mathematical functions
+['fabs', 'factorial', 'floor', 'fma', 'fmod', 'frexp', 'fsum']
+7 120
+__main__

@@ -1,0 +1,4 @@
+{'North': 2450, 'South': 1650, 'East': 1100}
+North {'count': 3, 'total': 2450, 'max': 1200}
+South {'count': 2, 'total': 1650, 'max': 950}
+East {'count': 1, 'total': 1100, 'max': 1100}

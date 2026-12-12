@@ -1,0 +1,5 @@
+$ python main.py
+main.rate         = 0.05
+calculations.rate = 0.08
+interest: 1600.0
+interest: 2000.0

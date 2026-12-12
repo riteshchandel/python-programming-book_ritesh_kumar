@@ -1,0 +1,5 @@
+$ PYTHONPATH=location_one:location_two python main.py
+_NamespacePath
+  portion: /home/student/namespace_pkg/location_one/research_tools
+  portion: /home/student/namespace_pkg/location_two/research_tools
+[15.0, 30.0] 23.333333333333332

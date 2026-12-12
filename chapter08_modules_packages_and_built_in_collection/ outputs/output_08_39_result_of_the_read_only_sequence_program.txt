@@ -1,0 +1,3 @@
+Mon Fri ('Tue', 'Wed') 5
+['Mon', 'Tue', 'Wed', 'Thu', 'Fri'] True
+TypeError: 'ReadOnlySequence' object does not support item assignment

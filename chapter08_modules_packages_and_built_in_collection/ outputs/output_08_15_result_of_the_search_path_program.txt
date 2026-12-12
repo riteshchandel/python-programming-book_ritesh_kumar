@@ -1,0 +1,10 @@
+$ python app/main.py
+script directory : /home/student/path_demo/app
+working directory: /home/student/path_demo
+search path:
+  0: /home/student/path_demo/app
+  1: /usr/local/lib/python313.zip
+  2: /usr/local/lib/python3.13
+  3: /usr/local/lib/python3.13/lib-dynload
+  4: /usr/local/lib/python3.13/site-packages
+  5: /usr/lib/python3/dist-packages

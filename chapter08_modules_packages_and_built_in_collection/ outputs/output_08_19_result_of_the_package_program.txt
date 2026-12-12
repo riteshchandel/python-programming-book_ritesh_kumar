@@ -1,0 +1,6 @@
+$ python app.py
+>> math_tools/__init__.py runs
+1.0 9
+24
+42
+28.27 True

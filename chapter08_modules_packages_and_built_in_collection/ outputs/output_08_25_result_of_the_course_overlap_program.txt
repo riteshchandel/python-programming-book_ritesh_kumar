@@ -1,0 +1,4 @@
+both  : ['Isha', 'Meera', 'Ravi']
+only  Python: ['Asha', 'Kabir', 'Neha']
+|A u B| = 8  check: 8
+exactly one course: ['Arjun', 'Asha', 'Kabir', 'Neha', 'Tanvi']
