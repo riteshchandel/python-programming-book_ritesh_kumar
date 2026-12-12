@@ -1,0 +1,3 @@
+[('Asha', 86), ('Neha', 91), ('Kabir', 73)]
+{'roll_no': '21', 'name': 'Isha', 'dept': 'AI&DS', 'sem': '4'}
+[('Asha', 82), ('Ravi', 76), ('Neha', 91)]

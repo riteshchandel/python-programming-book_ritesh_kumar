@@ -1,0 +1,1 @@
+2 4 6 <- what a for loop does behind the scenes

@@ -1,0 +1,9 @@
+Enter marks (-1 to finish): 72
+Enter marks (-1 to finish): abc
+Enter a numeric value.
+Enter marks (-1 to finish): 88
+Enter marks (-1 to finish): 130
+Marks must be between 0 and 100.
+Enter marks (-1 to finish): 64
+Enter marks (-1 to finish): -1
+Average of 3 marks: 74.67

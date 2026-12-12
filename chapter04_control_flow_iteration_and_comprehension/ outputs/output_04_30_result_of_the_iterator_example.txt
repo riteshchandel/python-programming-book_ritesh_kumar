@@ -1,0 +1,5 @@
+list list_iterator
+10 20 30
+No more items
+10 20 10
+True

@@ -1,0 +1,5 @@
+2024 leap True
+2026 not leap True
+1900 not leap True
+2000 leap True
+2100 not leap True

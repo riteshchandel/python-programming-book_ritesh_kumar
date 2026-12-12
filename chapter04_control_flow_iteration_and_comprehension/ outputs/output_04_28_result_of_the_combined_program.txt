@@ -1,0 +1,2 @@
+13 -> found
+7 -> not found (continue does not stop else)

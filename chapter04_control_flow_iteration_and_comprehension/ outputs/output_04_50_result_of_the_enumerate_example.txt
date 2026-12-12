@@ -1,0 +1,8 @@
+0 Python
+1 DBMS
+2 AI
+3 Computer Networks
+1. Python
+2. DBMS
+3. AI
+4. Computer Networks

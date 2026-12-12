@@ -1,0 +1,6 @@
+1 1000000 1000000
+True
+48 bytes for the range object
+8000056 bytes for the equivalent list
+[3, 5, 7] [9, 7, 5, 3] []
+ValueError: range() arg 3 must not be zero

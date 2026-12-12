@@ -1,0 +1,5 @@
+Checked: 104
+Checked: 108
+Checked: 112
+Student found: 119
+Search operation completed.

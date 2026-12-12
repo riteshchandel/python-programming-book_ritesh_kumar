@@ -1,0 +1,5 @@
+('Asha', 'Ravi', 'Neha')
+(86, 91, 88)
+Period 1: ('Python', 'AI')
+Period 2: ('Maths', 'Python')
+Period 3: ('DBMS', 'Lab')

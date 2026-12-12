@@ -1,0 +1,5 @@
+Temperature is above the reference value.
+The number is positive.
+This statement belongs to the if block.
+Program completed.
+A username has been provided.

@@ -1,0 +1,2 @@
+30 -> target not found
+28 -> target found

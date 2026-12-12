@@ -1,0 +1,2 @@
+60 -> the hall is exactly full
+45 -> seats free: 15

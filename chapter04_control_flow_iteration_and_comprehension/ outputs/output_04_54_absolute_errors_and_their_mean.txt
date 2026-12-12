@@ -1,0 +1,2 @@
+Absolute errors    : [2, 1, 2, 2]
+Mean absolute error: 1.75

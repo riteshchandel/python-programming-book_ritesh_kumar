@@ -1,0 +1,5 @@
+No. Item             Qty    Amount
+1   Notebook           4    180.00
+2   Gel pen (pack)     2    120.00
+3   Geometry box       1    115.00
+Total                       415.00

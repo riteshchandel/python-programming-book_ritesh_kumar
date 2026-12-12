@@ -1,0 +1,8 @@
+Marks: 78
+Marks: 85
+Marks: 69
+P
+Y
+name = Ananya
+programme = AI&DS
+semester = 5

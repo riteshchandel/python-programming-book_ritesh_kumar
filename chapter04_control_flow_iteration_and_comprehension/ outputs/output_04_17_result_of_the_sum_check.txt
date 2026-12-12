@@ -1,0 +1,2 @@
+Sum by loop    : 5050
+Sum by formula : 5050

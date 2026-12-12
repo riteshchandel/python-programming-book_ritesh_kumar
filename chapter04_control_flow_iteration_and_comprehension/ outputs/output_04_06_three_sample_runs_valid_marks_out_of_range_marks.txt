@@ -1,0 +1,6 @@
+Enter marks (0-100): 73.5
+Grade: B
+Enter marks (0-100): 125
+Error: marks must be between 0 and 100.
+Enter marks (0-100): seventy
+Error: enter a valid numeric value.

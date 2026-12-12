@@ -1,0 +1,3 @@
+Number of students: 6
+Class average     : 66.33
+Students passed   : 5

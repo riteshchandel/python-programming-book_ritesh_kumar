@@ -1,0 +1,4 @@
+Paid Rs. 450.00, reference T8812
+Payment failed: Insufficient balance
+Payment pending; extra fields: {}
+Unrecognised response: {'code': 500}

@@ -1,0 +1,6 @@
+('add', 12, 8)           -> 20
+('greet', 'Ananya')      -> Hello, Ananya!
+('multiply', 4, 5.5)     -> 22.0
+('add', '4', 5)          -> Invalid command
+('quit',)                -> Application closed
+('delete', 3)            -> Invalid command

@@ -1,0 +1,2 @@
+27 is an odd number
+40 is an even number

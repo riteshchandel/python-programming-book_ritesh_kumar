@@ -1,0 +1,4 @@
+Origin
+On the x-axis at 3
+General point: 2 5
+('x', 'y')

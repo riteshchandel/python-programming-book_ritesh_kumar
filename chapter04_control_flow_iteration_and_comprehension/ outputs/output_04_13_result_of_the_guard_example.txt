@@ -1,0 +1,3 @@
+(5, 5) lies on the line y = x
+(7, 2) lies below the line y = x
+(1, 8) lies above the line y = x

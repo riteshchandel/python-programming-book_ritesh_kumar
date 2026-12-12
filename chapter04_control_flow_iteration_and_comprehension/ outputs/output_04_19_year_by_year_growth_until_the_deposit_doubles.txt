@@ -1,0 +1,13 @@
+Year  1: Rs. 107,000.00
+Year  2: Rs. 114,490.00
+Year  3: Rs. 122,504.30
+Year  4: Rs. 131,079.60
+Year  5: Rs. 140,255.17
+Year  6: Rs. 150,073.04
+Year  7: Rs. 160,578.15
+Year  8: Rs. 171,818.62
+Year  9: Rs. 183,845.92
+Year 10: Rs. 196,715.14
+Year 11: Rs. 210,485.20
+Years by loop    : 11
+Years by formula : 11

@@ -1,0 +1,4 @@
+Minute  0: 21.4 degree C
+Minute 15: 21.8 degree C
+Minute 30: 22.1 degree C
+Minute 45: 22.0 degree C

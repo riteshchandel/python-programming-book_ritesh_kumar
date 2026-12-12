@@ -1,0 +1,11 @@
+Attempt 1: enter PIN: 1111
+Incorrect PIN.
+Attempt 2: enter PIN: 4826
+PIN accepted. Welcome!
+Attempt 1: enter PIN: 1111
+Incorrect PIN.
+Attempt 2: enter PIN: 2222
+Incorrect PIN.
+Attempt 3: enter PIN: 3333
+Incorrect PIN.
+Three wrong attempts. Card blocked; contact your bank.

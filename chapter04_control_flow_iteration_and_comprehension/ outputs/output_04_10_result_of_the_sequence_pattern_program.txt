@@ -1,0 +1,5 @@
+(0, 0) origin
+(4, 0) on the x-axis at 4
+(0, -3) on the y-axis at -3
+(4, 9) general point 4 9
+First: 10 Middle: [20, 30] Last: 40

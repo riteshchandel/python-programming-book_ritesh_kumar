@@ -1,0 +1,4 @@
+[('Asha', 86), ('Ravi', 91), ('Neha', 88)]
+[('C1', 100), ('C2', 200)]
+[('C1', 100), ('C2', 200), ('C3', 'N/A')]
+ValueError: zip() argument 2 is shorter than argument 1
